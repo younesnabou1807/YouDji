@@ -1,0 +1,73 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouDji Store</title>
+  <style>
+    body {font-family: Arial; margin:0; background:#f5f5f5;}
+    header {background:#000; color:#fff; padding:20px; text-align:center;}
+    header h1 {margin:0; font-size:28px;}
+    nav {margin-top:10px;}
+    nav a {color:#fff; margin:0 15px; text-decoration:none; font-weight:bold;}
+    .container {padding:20px;}
+    .products {display:grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap:20px;}
+    .card {background:#fff; padding:15px; border-radius:15px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.1); transition:0.3s;}
+    .card:hover {transform:scale(1.05);}
+    .card img {width:100%; border-radius:10px;}
+    .price {color:#e91e63; font-weight:bold; font-size:18px;}
+    button {background:#000; color:#fff; padding:10px; border:none; border-radius:8px; cursor:pointer; margin-top:10px;}
+    button:hover {background:#e91e63;}
+    .form-box {background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.1); max-width:400px; margin:auto;}
+    input, textarea {width:100%; padding:10px; margin:8px 0; border-radius:8px; border:1px solid #ccc;}
+    footer {background:#000; color:#fff; text-align:center; padding:15px; margin-top:20px;}
+  </style>
+</head>
+<body><header>
+  <h1>YouDji Store 🔥</h1>
+  <nav>
+    <a href="#">الرئيسية</a>
+    <a href="#products">المنتجات</a>
+    <a href="#order">اطلب الآن</a>
+  </nav>
+</header><div class="container">
+  <h2 id="products">🔥 منتجات YouDji</h2>
+  <div class="products"><div class="card">
+  <img src="https://via.placeholder.com/200" alt="T-shirt">
+  <h3>تيشرت مطبوع</h3>
+  <p class="price">2500 دج</p>
+  <button onclick="scrollToOrder()">اطلب الآن</button>
+</div>
+
+<div class="card">
+  <img src="https://via.placeholder.com/200" alt="Cup">
+  <h3>كأس مطبوع</h3>
+  <p class="price">1500 دج</p>
+  <button onclick="scrollToOrder()">اطلب الآن</button>
+</div>
+
+  </div>
+</div><div class="container" id="order">
+  <h2>🛒 اطلب منتجك</h2>  <div class="form-box">
+    <input type="text" id="name" placeholder="اسمك">
+    <input type="text" id="phone" placeholder="رقم الهاتف">
+    <textarea id="product" placeholder="وش حاب تطبع (الوصف)"></textarea>
+    <button onclick="sendOrder()">إرسال الطلب</button>
+  </div>
+</div><footer>
+  <p>© 2026 YouDji Store</p>
+</footer><script>
+function scrollToOrder(){
+  document.getElementById('order').scrollIntoView({behavior:'smooth'});
+}
+
+function sendOrder(){
+  let name = document.getElementById('name').value;
+  let phone = document.getElementById('phone').value;
+  let product = document.getElementById('product').value;
+
+  let message = طلب جديد:%0Aالاسم: ${name}%0Aالهاتف: ${phone}%0Aالطلب: ${product};
+
+  window.open(https://www.facebook.com/nbfamily08?message=${message}, '_blank');
+}
+</script></body>
+</html>
